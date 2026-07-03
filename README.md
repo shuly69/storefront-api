@@ -17,6 +17,12 @@ Categories, a product catalogue and customer orders — with JWT authentication,
 
 > This is a backend-only project, intentionally focused as a showcase of clean, production-shaped NestJS code rather than a full store.
 
+<div align="center">
+  <img src="docs/swagger-ui.png" alt="Swagger UI documenting the Storefront API endpoints" width="860" />
+  <br />
+  <sub>Interactive OpenAPI documentation, served at <code>/docs</code>.</sub>
+</div>
+
 ---
 
 ## Table of contents
